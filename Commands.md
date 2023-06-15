@@ -10,6 +10,10 @@
 
 ```/claim wand``` - gives you the claiming wand item*
 
+```/claim addplayer``` - gives you the claiming wand item*
+
+```/claim removeplayer``` - gives you the claiming wand item*
+
 # Administrator commands
 
 ```/fclaim addmax``` - let's you add more blocks to a user's claiming block cap
